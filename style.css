@@ -1,0 +1,634 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f7f5f1;
+    color: #25263a;
+    line-height: 1.7;
+}
+
+
+/* HEADER */
+
+.top-header {
+    background: #20243a;
+    color: white;
+    padding: 22px 6%;
+    text-align: center;
+
+    animation: slideDown 1s ease;
+}
+
+.logo {
+    font-size: 29px;
+    font-weight: 800;
+    color: #ff9b71;
+}
+
+.top-header nav {
+    margin-top: 18px;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #f5f5f5;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff9b71;
+    transform: translateY(-4px);
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 360px;
+    padding: 65px 10%;
+
+    background: linear-gradient(
+        120deg,
+        #20243a,
+        #42476a
+    );
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    animation: heroAppear 1.2s ease;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 5vw, 53px);
+    line-height: 1.2;
+    margin: 15px 0;
+
+    animation: textAppear 1.5s ease;
+}
+
+.hero p {
+    color: #e4e4ec;
+    margin-bottom: 25px;
+}
+
+.tag,
+.section-number {
+    color: #e66f51;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+
+/* FLOATING FOOD */
+
+.hero-symbol {
+    font-size: 110px;
+    background: #ffffff18;
+    border-radius: 50%;
+    padding: 25px;
+
+    animation: floatingFood 3s ease-in-out infinite;
+}
+
+
+/* PRIMARY LINK */
+
+.primary-link {
+    display: inline-block;
+
+    background: #ff946f;
+    color: #20243a;
+
+    padding: 12px 22px;
+    border-radius: 9px;
+
+    text-decoration: none;
+    font-weight: 700;
+
+    transition: 0.3s;
+}
+
+.primary-link:hover {
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px #ff946f50;
+}
+
+
+/* SECTIONS */
+
+.lab-section {
+    width: 88%;
+    max-width: 1100px;
+
+    margin: 35px auto;
+    padding: 30px;
+
+    background: white;
+
+    border: 1px solid #ebe7e0;
+    border-radius: 17px;
+
+    box-shadow: 0 7px 25px #20243a0b;
+}
+
+.lab-section h2 {
+    font-size: 25px;
+    color: #292d49;
+    margin: 8px 0;
+}
+
+.lab-section > p {
+    color: #777;
+    margin-bottom: 17px;
+}
+
+
+/* BUTTONS */
+
+button {
+    background: #e87958;
+    color: white;
+
+    border: none;
+
+    padding: 11px 17px;
+    margin: 6px 5px 6px 0;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-family: inherit;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #bd563c;
+
+    transform: translateY(-3px) scale(1.05);
+
+    box-shadow: 0 5px 15px #e8795850;
+}
+
+button:active {
+    transform: scale(0.93);
+}
+
+.button-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+
+/* RESULT PANEL */
+
+.result-panel {
+    background: #f0f4f2;
+
+    border-left: 4px solid #4c9b82;
+
+    padding: 16px;
+    margin-top: 18px;
+
+    border-radius: 8px;
+    min-height: 48px;
+
+    transition: 0.4s;
+}
+
+.result-panel:hover {
+    transform: translateX(5px);
+}
+
+
+/* DEMO CARDS */
+
+.demo-card {
+    background: #faf8f4;
+
+    padding: 20px;
+    border-radius: 12px;
+
+    margin-top: 17px;
+
+    border: 1px solid #eee9df;
+}
+
+.demo-card h3 {
+    color: #3c806e;
+    margin-bottom: 8px;
+}
+
+
+/* INPUT */
+
+input {
+    width: 100%;
+    max-width: 400px;
+
+    padding: 12px;
+
+    border: 1px solid #d9d5ce;
+    border-radius: 8px;
+
+    margin: 10px 0;
+
+    font-family: inherit;
+    outline: none;
+
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4c9b82;
+
+    box-shadow: 0 0 0 3px #4c9b821c;
+
+    transform: scale(1.02);
+}
+
+
+/* FOOD GRID */
+
+.food-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(205px, 1fr));
+
+    gap: 18px;
+
+    margin-top: 22px;
+}
+
+
+/* FOOD CARDS */
+
+.food-card {
+    background: #fff9f2;
+
+    border: 1px solid #f0e4d5;
+    border-radius: 13px;
+
+    padding: 21px;
+
+    transition: 0.4s;
+
+    animation: foodAppear 0.7s ease both;
+}
+
+.food-card:hover {
+    transform: translateY(-10px) scale(1.03);
+
+    box-shadow: 0 9px 20px #25263a20;
+}
+
+.food-emoji {
+    font-size: 35px;
+
+    display: inline-block;
+
+    animation: emojiFloat 2s ease-in-out infinite;
+}
+
+.food-card h3 {
+    color: #292d49;
+    font-size: 17px;
+    margin: 7px 0;
+}
+
+.food-price {
+    color: #34816d;
+    font-weight: 800;
+}
+
+
+/* CART AREA */
+
+.cart-area {
+    margin-top: 40px;
+    padding-top: 25px;
+
+    border-top: 2px dashed #ddd8cf;
+}
+
+
+/* CART ITEMS */
+
+.cart-item {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    flex-wrap: wrap;
+    gap: 10px;
+
+    background: #f5f5f8;
+
+    margin: 12px 0;
+    padding: 15px;
+
+    border-radius: 9px;
+
+    animation: cartAppear 0.5s ease;
+}
+
+.cart-item button {
+    padding: 7px 12px;
+}
+
+
+/* BILL PANEL */
+
+.bill-panel {
+    background: #20243a;
+
+    color: white;
+
+    padding: 25px;
+    margin-top: 20px;
+
+    border-radius: 13px;
+
+    transition: 0.3s;
+}
+
+.bill-panel:hover {
+    box-shadow: 0 10px 25px #20243a30;
+}
+
+.bill-panel p,
+.bill-panel h3 {
+    display: flex;
+    justify-content: space-between;
+
+    margin: 9px 0;
+}
+
+.bill-panel h3 {
+    color: #ffad85;
+}
+
+
+/* CLEAR BUTTON */
+
+.clear-button {
+    background: #596078;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #20243a;
+
+    color: #e9e9ef;
+
+    text-align: center;
+
+    padding: 28px;
+    margin-top: 45px;
+
+    animation: footerAppear 1.5s ease;
+}
+
+footer h3 {
+    color: #ff9b71;
+}
+
+
+/* ==================================
+   ANIMATION KEYFRAMES
+================================== */
+
+
+/* Header Slides Down */
+
+@keyframes slideDown {
+
+    from {
+        opacity: 0;
+        transform: translateY(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Hero Appears */
+
+@keyframes heroAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* Hero Text Slides From Left */
+
+@keyframes textAppear {
+
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* Floating Burger */
+
+@keyframes floatingFood {
+
+    0%, 100% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    50% {
+        transform: translateY(-20px) rotate(8deg);
+    }
+
+}
+
+
+/* Food Card Animation */
+
+@keyframes foodAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* Floating Food Emoji */
+
+@keyframes emojiFloat {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+}
+
+
+/* Cart Animation */
+
+@keyframes cartAppear {
+
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+}
+
+
+/* Footer Animation */
+
+@keyframes footerAppear {
+
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+
+}
+
+
+/* SCROLL REVEAL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(45px);
+
+    transition:
+        opacity 0.8s ease,
+        transform 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media(max-width: 650px) {
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 45px 7%;
+    }
+
+    .hero-symbol {
+        font-size: 65px;
+    }
+
+    .lab-section {
+        width: 94%;
+        padding: 20px;
+    }
+
+    .top-header nav {
+        gap: 12px;
+    }
+
+    .cart-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+}
+
+
+/* REDUCE ANIMATIONS FOR ACCESSIBILITY */
+
+@media(prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+
+        animation-duration: 0.01ms !important;
+
+        animation-iteration-count: 1 !important;
+
+        transition-duration: 0.01ms !important;
+
+        scroll-behavior: auto !important;
+
+    }
+
+}

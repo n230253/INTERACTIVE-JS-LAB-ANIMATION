@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CampusBite | RGUKT Food Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="top-header">
+
+    <div class="logo">🍱 CampusBite</div>
+
+    <p>Good Food. Great Campus Life.</p>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#variables">Variables</a>
+        <a href="#functions">Functions</a>
+        <a href="#events">Events</a>
+        <a href="#triggers">Triggers</a>
+        <a href="#popups">Popups</a>
+        <a href="#menu">Order Food</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section id="home" class="hero">
+
+    <div class="hero-content">
+
+        <span class="tag">RGUKT STUDENT FOOD HUB</span>
+
+        <h1>
+            Your Campus.<br>
+            Your Favourite Food.
+        </h1>
+
+        <p>
+            Explore delicious meals and make your
+            campus food break special.
+        </p>
+
+        <a href="#menu" class="primary-link">
+            Discover Menu →
+        </a>
+
+    </div>
+
+    <div class="hero-symbol">🍔</div>
+
+</section>
+
+
+<!-- MODULE 1: VARIABLES -->
+
+<section id="variables" class="lab-section reveal">
+
+    <span class="section-number">MODULE 01</span>
+
+    <h2>Variables & Scope</h2>
+
+    <p>
+        Understand how JavaScript stores and manages information.
+    </p>
+
+    <button onclick="showScopeDetails()">
+        Run Scope Example
+    </button>
+
+    <div class="result-panel" id="scopeResult">
+
+        Your scope demonstration will appear here.
+
+    </div>
+
+</section>
+
+
+<!-- MODULE 2: FUNCTIONS -->
+
+<section id="functions" class="lab-section reveal">
+
+    <span class="section-number">MODULE 02</span>
+
+    <h2>JavaScript Functions</h2>
+
+    <p>
+        Explore different ways of creating reusable functions.
+    </p>
+
+    <div class="button-group">
+
+        <button onclick="testDeclaration()">
+            Declaration
+        </button>
+
+        <button onclick="testExpression()">
+            Expression
+        </button>
+
+        <button onclick="testArrow()">
+            Arrow Function
+        </button>
+
+        <button onclick="testAnonymous()">
+            Anonymous
+        </button>
+
+        <button onclick="testIIFE()">
+            IIFE
+        </button>
+
+    </div>
+
+    <div class="result-panel" id="functionResult">
+
+        Select a function type to see its result.
+
+    </div>
+
+</section>
+
+
+<!-- MODULE 3: EVENTS -->
+
+<section id="events" class="lab-section reveal">
+
+    <span class="section-number">MODULE 03</span>
+
+    <h2>JavaScript Events</h2>
+
+
+    <div class="demo-card">
+
+        <h3>Mouse Interaction</h3>
+
+        <button id="mouseTest">
+            Interact With Me
+        </button>
+
+        <p id="mouseOutput">
+            Try clicking, hovering and double-clicking.
+        </p>
+
+    </div>
+
+
+    <div class="demo-card">
+
+        <h3>Keyboard Interaction</h3>
+
+        <input
+            type="text"
+            id="keyInput"
+            placeholder="Type something here"
+        >
+
+        <p id="keyOutput">
+            Your keyboard activity appears here.
+        </p>
+
+    </div>
+
+
+    <div class="demo-card">
+
+        <h3>Form Interaction</h3>
+
+        <form id="studentForm">
+
+            <input
+                type="text"
+                id="studentInput"
+                placeholder="Enter student name"
+                required
+            >
+
+            <button type="submit">
+                Register
+            </button>
+
+        </form>
+
+        <p id="studentOutput"></p>
+
+    </div>
+
+</section>
+
+
+<!-- MODULE 4: EVENT HANDLING -->
+
+<section id="triggers" class="lab-section reveal">
+
+    <span class="section-number">MODULE 04</span>
+
+    <h2>Event Handling & Triggers</h2>
+
+    <div class="button-group">
+
+        <button onclick="inlineExample()">
+            Inline Handler
+        </button>
+
+        <button id="domExample">
+            DOM Handler
+        </button>
+
+        <button id="listenerExample">
+            Event Listener
+        </button>
+
+        <button onclick="removeListener()">
+            Remove Listener
+        </button>
+
+        <button onclick="simulateClick()">
+            Programmatic Click
+        </button>
+
+        <button onclick="fireCustomEvent()">
+            Custom Event
+        </button>
+
+    </div>
+
+    <div class="result-panel" id="triggerOutput">
+
+        Event handling results will appear here.
+
+    </div>
+
+</section>
+
+
+<!-- MODULE 5: POPUPS -->
+
+<section id="popups" class="lab-section reveal">
+
+    <span class="section-number">MODULE 05</span>
+
+    <h2>JavaScript Popup Boxes</h2>
+
+    <div class="button-group">
+
+        <button onclick="openAlert()">
+            Alert Box
+        </button>
+
+        <button onclick="openConfirmation()">
+            Confirm Box
+        </button>
+
+        <button onclick="openPrompt()">
+            Prompt Box
+        </button>
+
+    </div>
+
+    <div class="result-panel" id="popupOutput">
+
+        Popup demonstration results appear here.
+
+    </div>
+
+</section>
+
+
+<!-- MODULE 6: FOOD MENU -->
+
+<section id="menu" class="lab-section menu-section reveal">
+
+    <span class="section-number">MODULE 06</span>
+
+    <h2>Explore the Food Menu</h2>
+
+    <p>
+        Choose your favourite food and add it to your basket.
+    </p>
+
+    <input
+        type="search"
+        id="foodSearch"
+        placeholder="🔍 Search meals..."
+    >
+
+    <div class="food-grid" id="foodList"></div>
+
+
+    <!-- SHOPPING BASKET -->
+
+    <div class="cart-area">
+
+        <h2>🛒 Your Food Basket</h2>
+
+        <p id="cartMessage">
+            Your selected food items will appear here.
+        </p>
+
+        <div id="basketItems"></div>
+
+
+        <!-- BILL -->
+
+        <div class="bill-panel">
+
+            <p>
+                Subtotal
+                <span>₹<b id="subtotal">0.00</b></span>
+            </p>
+
+            <p>
+                GST (5%)
+                <span>₹<b id="gst">0.00</b></span>
+            </p>
+
+            <p>
+                Discount (10%)
+                <span>₹<b id="discount">0.00</b></span>
+            </p>
+
+            <hr>
+
+            <h3>
+                Grand Total
+                <span>₹<b id="grandTotal">0.00</b></span>
+            </h3>
+
+            <button onclick="submitOrder()">
+                Place My Order
+            </button>
+
+            <button
+                class="clear-button"
+                onclick="emptyBasket()"
+            >
+                Clear Basket
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h3>CampusBite 🍱</h3>
+
+    <p>Made for RGUKT Campus Students</p>
+
+    <p>HTML • CSS • JavaScript | WT Lab Task 03</p>
+
+</footer>
+
+</body>
+
+</html>
